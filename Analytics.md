@@ -7,7 +7,7 @@ Analytics helps having better insights of which cards is the most used, and how.
 
 ### What is collected ?
 
-Cardboard only collects which card is used, and which pages are viewed.
+Epiboard only collects which card is used, and which pages are viewed.
 
 For example
 * If a user adds the TopSite card, this will be tracked as `cards: add: topSites`
