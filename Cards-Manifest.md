@@ -2,7 +2,7 @@ Manifest is optional
 ```Javascript
 {
 	"size": 1, // Card size
-	"custom": { // Also remove toolbar background
+	"theme": { // Also remove toolbar background
 		"title": "#000000",
 		"actions": "#ffffff"
 	},
