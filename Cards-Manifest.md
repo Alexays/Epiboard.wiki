@@ -1,7 +1,7 @@
 Manifest is optional
 ```Javascript
 {
-	"size": 1, // Card size
+	"size": 1, // Card width size
 	"theme": { // Also remove toolbar background
 		"title": "#000000",
 		"actions": "#ffffff"
