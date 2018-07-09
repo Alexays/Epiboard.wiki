@@ -4,7 +4,7 @@ Manifest is optional
 	"size": 1, // Card width size
 	"theme": { // Also remove toolbar background
 		"title": "#000000",
-		"actions": "#ffffff"
+		"actions": "auto"
 	},
 	"cacheValidity": 60, // Cache Validity in seconds
 	"origins": [], // Origins Authorization URLs
