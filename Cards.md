@@ -2,7 +2,6 @@
 ```Javascript
 {
 	"size": 1, // Card width size
-	"title": "", // Optional, override default title
 	"theme": { // Also remove toolbar background
 		"title": "#000000",
 		"actions": "auto" // Auto alternates between black and white color
