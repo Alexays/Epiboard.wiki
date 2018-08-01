@@ -19,6 +19,8 @@
 this.$emit('init');
 // Card is loaded and data will be saved in cache
 this.$emit('init', true);
+// Card is loaded and `foo` value will be saved in cache
+this.$emit('init', ['foo']);
 // Card is loaded and data will not be saved in cache
 this.$emit('init', false);
 // Card has got an error while loading and show warning with error
