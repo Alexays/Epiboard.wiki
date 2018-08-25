@@ -5,5 +5,5 @@ I explain them all here: [Permissions](https://github.com/Alexays/Epiboard/wiki/
 
 You are a developer and you want to add a new card take a look here: [Cards](https://github.com/Alexays/Epiboard/wiki/Cards)
 
-Cardboard uses Google Analytics to collect usage data.
+Epiboard uses Google Analytics to collect usage data.
 More info at [Analytics](https://github.com/Alexays/Epiboard/wiki/Analytics)
