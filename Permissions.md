@@ -1,4 +1,5 @@
-*Theses permissions are not optional only due to limitations of [webextension-polyfill](https://github.com/mozilla/webextension-polyfill)*
+*Theses permissions are not optional only due to limitations, learn more: [chrome](https://developer.chrome.com/extensions/permissions), [firefox](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/optional_permissions)*
+
 
 - **storage**: to save user's settings such as background image
 - **sessions**: to retreive chrome sessions linked to your account and display them in a card
