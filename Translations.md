@@ -1,4 +1,4 @@
-**You want to help for the translations by what you found mistakes or just add a language.**
+### You want to help for the translations by what you found mistakes or just add a language.
 
 **General Translations** are located in [i18n folder](https://github.com/Alexays/Epiboard/tree/master/src/i18n).
 
