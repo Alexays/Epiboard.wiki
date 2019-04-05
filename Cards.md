@@ -6,6 +6,7 @@
 		"title": "#000000",
 		"actions": "auto" // Auto alternates between black and white color
 	},
+	"allowMultiple": false, // Allow the card to be added multiple times
 	"settings": {}, // Default settings
 	"cacheValidity": 60, // Cache Validity in seconds
 	"origins": [], // Origins Authorization URLs
